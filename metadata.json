@@ -1,0 +1,8 @@
+{
+  "name": "LearnSpace",
+  "description": "A comprehensive learning management system with admin, instructor, and learner interfaces, featuring course management, quiz builders, and progress tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
